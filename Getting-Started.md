@@ -3,7 +3,7 @@ Welcome to the roa-texture-loader wiki!
 # Creating a texture pack
 creating a texture pack is really simple, and it very similar to how rivals' workshop format works.
 
-Here is a template texture pack that changed the main menu rivals icon to its japanese variant:
+Here is a template texture pack that you can edit to your liking, it overwrites the main menu icon to its japanese variant
 [example-pack.zip](https://github.com/user-attachments/files/24424478/example-pack.zip)
 
 <img width="517" height="267" alt="image" src="https://github.com/user-attachments/assets/caf3c8f0-7deb-4817-9c1c-f03f601ab9f2" />
@@ -43,7 +43,7 @@ This process is thankfully very easy, YellowAfterlife has created a `data.win` v
 
 inside of the `data.win` you will want to open `data.win` by clicking "Menu!" on the top left of the page and "Open..." inside the dragdown. once thats successful you will have to go back into the dragdown menu and click "Save strips". this process takes a bit of time.
 
-###### the extracting also pauses if you minimize the tab or go to a different window also :skull:. so don't do anything else while this is happening
+* the extracting also pauses if you minimize the tab or go to a different window also :skull:. so don't do anything else while this is happening
 
 <img width="398" height="228" alt="firefox_S916PnSgqT" src="https://github.com/user-attachments/assets/732b6d66-7701-4014-baad-24a710a054cd"/>
 
