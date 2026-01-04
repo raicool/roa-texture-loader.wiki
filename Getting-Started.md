@@ -1,0 +1,50 @@
+Welcome to the roa-texture-loader wiki!
+
+# Creating a texture pack
+creating a texture pack is really simple, and it very similar to how rivals' workshop format works.
+
+Here is a template texture pack that changed the main menu rivals icon to its japanese variant:
+[example-pack.zip](https://github.com/user-attachments/files/24424478/example-pack.zip)
+
+<img width="517" height="267" alt="image" src="https://github.com/user-attachments/assets/caf3c8f0-7deb-4817-9c1c-f03f601ab9f2" />
+
+
+## Texture pack folder format
+```
+texturepack-folder
+│   pack.png
+│   pack.ini
+│
+└───spr
+│   │   <sprite_name>_strip#.png
+│   │   ...
+│   
+└───shader
+    │   <shader_name>.glsl
+    │   ...
+```
+
+`pack.png` and `pack.ini` are not required, but can be used to identify your texture pack inside the texture pack list
+
+ex; 
+
+<img width="352" height="233" alt="RivalsofAether_Z3Zi1J4JCr" src="https://github.com/user-attachments/assets/274f20d4-6a13-460d-a769-1e9203ef1492" />
+
+## Sprites folder (`spr/`)
+inside the `spr/` folder you can place any rivals sprite or spritestrip into it (the image format must be .png, of course)
+
+## Shaders folder (`shader/`)
+This folder currently isnt implemented, but when it will. you will be able to overwrite various shaders inside of the game. (e.g. text outlines, Merchant Port's ocean effect wave, etc)
+
+**_spritestrips_** are defined by adding _strip# at the end of the file name, just like with workshop sprites
+
+# Migrating from rivals modding tool mods
+This process is thankfully very easy, YellowAfterlife has created a `data.win` viewer (https://yal.cc/game-tools/yytextureview/) that allows custom sprites installed by the rivals modding tool to be extracted into spritestrips.
+
+inside of the `data.win` you will want to open `data.win` by clicking "Menu!" on the top left of the page and "Open..." inside the dragdown. once thats successful you will have to go back into the dragdown menu and click "Save strips". this process takes a bit of time.
+
+###### the extracting also pauses if you minimize the tab or go to a different window also :skull:. so don't do anything else while this is happening
+
+<img width="398" height="228" alt="firefox_S916PnSgqT" src="https://github.com/user-attachments/assets/732b6d66-7701-4014-baad-24a710a054cd"/>
+
+It will ask to download a zip file that contains all of the spritestrips, download those and extract them. You can then pick which sprites you need and copy them into your texture packs sprite folder!
