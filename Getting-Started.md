@@ -9,7 +9,7 @@ Here is a template texture pack that changed the main menu rivals icon to its ja
 <img width="517" height="267" alt="image" src="https://github.com/user-attachments/assets/caf3c8f0-7deb-4817-9c1c-f03f601ab9f2" />
 
 
-## Texture pack folder format
+# Texture pack folder format
 ```
 texturepack-folder
 │   pack.png
