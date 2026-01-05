@@ -63,7 +63,7 @@ This process is thankfully very easy, YellowAfterlife has created a `data.win` v
 
 inside of yytextureview, you will want to open `data.win` by clicking "Menu!" on the top left of the page and "Open..." inside the dragdown. once thats successful you will have to go back into the dragdown menu and click "Save strips". this process takes a bit of time.
 
-* the extracting also pauses if you minimize the tab or go to a different window also :skull:. so don't do anything else while this is happening
+> the extracting also pauses if you minimize the tab or go to a different window also :skull:. so don't do anything else while this is happening
 
 <img width="398" height="228" alt="firefox_S916PnSgqT" src="https://github.com/user-attachments/assets/732b6d66-7701-4014-baad-24a710a054cd"/>
 
