@@ -51,10 +51,10 @@ roa_logo_half_spr:
 ## Sprites folder (`spr/`)
 inside the `spr/` folder you can place any rivals sprite or spritestrip into it (the image format must be .png, of course)
 
+**_spritestrips_** are defined by adding _strip# at the end of the file name, just like with workshop sprites
+
 ## Shaders folder (`shader/`)
 This folder currently isnt implemented, but when it will. you will be able to overwrite various shaders inside of the game. (e.g. text outlines, Merchant Port's ocean effect wave, etc)
-
-**_spritestrips_** are defined by adding _strip# at the end of the file name, just like with workshop sprites
 
 # Migrating from rivals modding tool mods
 This process is thankfully very easy, YellowAfterlife has created a `data.win` viewer called yytextureview (https://yal.cc/game-tools/yytextureview/) that allows custom sprites installed by the rivals modding tool to be extracted into spritestrips.
