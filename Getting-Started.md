@@ -47,4 +47,4 @@ inside of yytextureview, you will want to open `data.win` by clicking "Menu!" on
 
 <img width="398" height="228" alt="firefox_S916PnSgqT" src="https://github.com/user-attachments/assets/732b6d66-7701-4014-baad-24a710a054cd"/>
 
-It will ask to download a zip file that contains all of the spritestrips, download those and extract them. You can then pick which sprites you need and copy them into your texture packs sprite folder!
+It will ask to download a zip file that contains all of the spritestrips, download those and extract them. You can then pick which sprites you need and copy them into your texture pack's sprite folder!
