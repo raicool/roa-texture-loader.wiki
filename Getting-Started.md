@@ -39,9 +39,9 @@ This folder currently isnt implemented, but when it will. you will be able to ov
 **_spritestrips_** are defined by adding _strip# at the end of the file name, just like with workshop sprites
 
 # Migrating from rivals modding tool mods
-This process is thankfully very easy, YellowAfterlife has created a `data.win` viewer (https://yal.cc/game-tools/yytextureview/) that allows custom sprites installed by the rivals modding tool to be extracted into spritestrips.
+This process is thankfully very easy, YellowAfterlife has created a `data.win` viewer called yytextureview (https://yal.cc/game-tools/yytextureview/) that allows custom sprites installed by the rivals modding tool to be extracted into spritestrips.
 
-inside of the `data.win` you will want to open `data.win` by clicking "Menu!" on the top left of the page and "Open..." inside the dragdown. once thats successful you will have to go back into the dragdown menu and click "Save strips". this process takes a bit of time.
+inside of yytextureview, you will want to open `data.win` by clicking "Menu!" on the top left of the page and "Open..." inside the dragdown. once thats successful you will have to go back into the dragdown menu and click "Save strips". this process takes a bit of time.
 
 * the extracting also pauses if you minimize the tab or go to a different window also :skull:. so don't do anything else while this is happening
 
