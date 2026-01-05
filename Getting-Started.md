@@ -33,8 +33,8 @@ e.g.
 
 `spr_prop.ini` defines custom properties for sprites, such as
 
-* xoffset - x offset of where the sprite will be rendered from it's parent's origin point
-* yoffset - y offset of where the sprite will be rendered from it's parent's origin point
+* xoffset - x offset of where the sprite will be rendered from it's owner's origin point
+* yoffset - y offset of where the sprite will be rendered from it's owner's origin point
 * speed - sprite animation speed
 
 _example `spr_prop.ini` file:_
