@@ -4,7 +4,7 @@ Welcome to the roa-texture-loader wiki!
 creating a texture pack is really simple, and it very similar to how rivals' workshop format works.
 
 Here is a template texture pack that you can edit to your liking, it overwrites the main menu icon to its japanese variant
-[example-pack.zip](https://github.com/user-attachments/files/24424478/example-pack.zip)
+[example-pack.zip](https://github.com/user-attachments/files/24426654/example-pack.zip)
 
 <img width="517" height="267" alt="image" src="https://github.com/user-attachments/assets/caf3c8f0-7deb-4817-9c1c-f03f601ab9f2" />
 
@@ -14,6 +14,7 @@ Here is a template texture pack that you can edit to your liking, it overwrites 
 texturepack-folder
 │   pack.png
 │   pack.ini
+│   spr_prop.ini
 │
 └───spr
 │   │   <sprite_name>_strip#.png
@@ -26,9 +27,26 @@ texturepack-folder
 
 `pack.png` and `pack.ini` are not required, but can be used to identify your texture pack inside the texture pack list
 
-ex; 
+e.g.
 
 <img width="352" height="233" alt="RivalsofAether_Z3Zi1J4JCr" src="https://github.com/user-attachments/assets/274f20d4-6a13-460d-a769-1e9203ef1492" />
+
+`spr_prop.ini` defines custom properties for sprites, such as
+
+* xoffset - x offset of where the sprite will be rendered from it's parent's origin point
+* yoffset - y offset of where the sprite will be rendered from it's parent's origin point
+* speed - sprite animation speed
+
+_example `spr_prop.ini` file:_
+
+```yaml
+# this file can be used to define sprite instance variables
+
+roa_logo_half_spr:
+    xoffset: 98
+    yoffset: 50
+    speed: 5
+```
 
 ## Sprites folder (`spr/`)
 inside the `spr/` folder you can place any rivals sprite or spritestrip into it (the image format must be .png, of course)
