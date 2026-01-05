@@ -54,7 +54,7 @@ inside the `spr/` folder you can place any rivals sprite or spritestrip into it 
 **_spritestrips_** are defined by adding _strip# at the end of the file name, just like with workshop sprites
 
 ## Shaders folder (`shader/`)
-This folder currently isnt implemented, but when it will. you will be able to overwrite various shaders inside of the game. (e.g. text outlines, Merchant Port's ocean effect wave, etc)
+This folder currently isnt implemented and does nothing. Once it is, you will be able to overwrite various shaders inside of the game. (e.g. text outlines, Merchant Port's ocean distortion effect, Neo Fire Capital signs, etc)
 
 # Migrating from rivals modding tool mods
 This process is thankfully very easy, YellowAfterlife has created a `data.win` viewer called yytextureview (https://yal.cc/game-tools/yytextureview/) that allows custom sprites installed by the rivals modding tool to be extracted into spritestrips.
