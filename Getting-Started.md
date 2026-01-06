@@ -53,7 +53,7 @@ inside the `spr/` folder you can place any rivals sprite or spritestrip into it 
 
 **_spritestrips_** are defined by adding _strip# at the end of the file name, just like with workshop sprites
 
-> Changing the sprite size of certain projectiles (such as Orcane droplet, Kragg rock, Zetter fireball) can cause desyncs online, as some aspects of their trigger hitbox are affected by it. avoid changing these if possible.
+> Changing the sprite size of certain projectiles (such as Orcane droplet, Kragg rock, Zetter fireball) can cause desyncs online and unwanted affects offline, as some aspects of their trigger hitbox are affected by it. avoid changing these if possible.
 
 ## Shaders folder (`shader/`)
 This folder currently isnt implemented and does nothing. Once it is, you will be able to overwrite various shaders inside of the game. (e.g. text outlines, Merchant Port's ocean distortion effect, Neo Fire Capital signs, etc)
