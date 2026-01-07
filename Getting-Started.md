@@ -1,7 +1,7 @@
 Welcome to the roa-texture-loader wiki!
 
 # Creating a texture pack
-creating a texture pack is really simple, and it very similar to how rivals' workshop format works.
+creating a texture pack is really simple, and is very similar to how rivals' workshop format works.
 
 Here is a template texture pack that you can edit to your liking, it overwrites the main menu icon to its japanese variant
 [example-pack.zip](https://github.com/user-attachments/files/24426654/example-pack.zip)
