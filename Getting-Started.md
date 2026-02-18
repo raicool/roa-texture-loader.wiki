@@ -31,6 +31,14 @@ e.g.
 
 <img width="352" height="233" alt="RivalsofAether_Z3Zi1J4JCr" src="https://github.com/user-attachments/assets/274f20d4-6a13-460d-a769-1e9203ef1492" />
 
+_example `pack.ini` file:_
+```yaml
+pack-name: "example-pack"
+pack-description: "template texture pack"
+author: "user"
+version: 2.1.9.1
+```
+
 `spr_prop.ini` defines custom properties for sprites, such as
 
 * xoffset - x offset of where the sprite will be rendered from the owner's origin point
@@ -47,6 +55,7 @@ roa_logo_half_spr:
     yoffset: 50
     speed: 5
 ```
+> Certain sprites such as character animations will ignore animation speed variables due character states overwriting them
 
 ## Sprites folder (`spr/`)
 inside the `spr/` folder you can place any rivals sprite or spritestrip into it (the image format must be .png, of course)
