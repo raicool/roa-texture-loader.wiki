@@ -55,7 +55,7 @@ roa_logo_half_spr:
     yoffset: 50
     speed: 5
 ```
-> Certain sprites such as character animations will ignore animation speed variables due character states overwriting them. adding additional frames to said sprites will also not work properly
+> Certain sprites such as character animations will ignore animation speed variables due to character states overwriting them. adding additional frames to said sprites will also not work properly
 
 ## Sprites folder (`spr/`)
 inside the `spr/` folder you can place any rivals sprite or spritestrip into it (the image format must be .png, of course)
