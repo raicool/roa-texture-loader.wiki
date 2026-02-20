@@ -12,6 +12,7 @@ Here is a template texture pack that you can edit to your liking, it overwrites 
 # Texture pack folder format
 ```
 texturepack-folder
+|   local_pref.ini
 │   pack.png
 │   pack.ini
 │   spr_prop.ini
@@ -26,6 +27,8 @@ texturepack-folder
 ```
 
 `pack.png` and `pack.ini` are not required, but can be used to identify your texture pack inside the texture pack list
+
+`local_pref.ini` defines the **priority** _(the order that the texture pack gets loaded in; higher number = loads before other texture packs, lower number = vice versa)_, as well as if it is **enabled** or not. you don't need to include this file when sharing texture packs
 
 e.g.
 
