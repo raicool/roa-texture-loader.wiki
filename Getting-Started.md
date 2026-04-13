@@ -32,11 +32,11 @@ texturepack-folder
 
 `pack.png` and `pack.ini` are not required, but can be used to identify your texture pack inside the texture pack list
 
-`local_pref.ini` defines the **priority** _(the order that the texture pack gets loaded in; higher number = loads before other texture packs, lower number = vice versa)_, as well as if it is **enabled** or not. you don't need to include this file when sharing texture packs
-
 e.g.
 
 <img width="352" height="233" alt="RivalsofAether_Z3Zi1J4JCr" src="https://github.com/user-attachments/assets/274f20d4-6a13-460d-a769-1e9203ef1492" />
+
+`local_pref.ini` defines the **priority** _(the order that the texture pack gets loaded in; higher number = loads before other texture packs, lower number = vice versa)_, as well as if it is **enabled** or not. you don't need to include this file when sharing texture packs
 
 _example `pack.ini` file:_
 ```yaml
