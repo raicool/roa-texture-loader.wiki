@@ -69,6 +69,7 @@ inside the `spr/` folder you can place any rivals sprite or spritestrip into it 
 
 **_spritestrips_** are defined by adding _strip# at the end of the file name, just like with workshop sprites
 
+> [!CAUTION]
 > Changing the sprite size of certain projectiles (such as Orcane droplet, Kragg rock, Zetter fireball) can cause desyncs online and potential bugs offline, as some aspects of their trigger hitbox are affected by it. avoid changing these if possible.
 
 ## Shaders folder (`shader/`)
@@ -77,6 +78,7 @@ This folder currently isnt implemented and does nothing. Once it is, you will be
 ## Sounds/Music folder (`sound/`)
 This folder overwrites sound effects and music files within the game. self explanitory
 
+> [!WARNING]
 > overwriting music that have `_loop` suffixes start at a hardcoded offset and will skip the first couple of seconds as a result. currently trying to figure out what the offsets are for each file 🤔
 
 # Migrating from rivals modding tool mods
